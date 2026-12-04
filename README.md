@@ -120,5 +120,6 @@ and responsible AI solutions.
 - **Name:** Jonathan S. Aldana
 - **Institution:** Houston City College
 - **Program:** Applied AI and Robotics
-- **Email:** (jontufyesac@gmail.com)
+- **LinkedIn:** https://www.linkedin.com/in/jonathannotjondoe
+- **Email:** jontufyesac@gmail.com
 - **GitHub:** [notjondoe](https://github.com/notjondoe)
