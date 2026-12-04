@@ -16,6 +16,11 @@ This portfolio showcases my academic projects, technical skills,
 and professional development throughout the Applied AI and
 Robotics program.
 
+This portfolio is an evolving collection of my academic and
+personal AI projects. Additional coursework, technical skills,
+and completed projects will be incorporated as I continue
+developing my expertise in artificial intelligence and robotics.
+
 ## Technical Skills
 
 ### Programming and Development
