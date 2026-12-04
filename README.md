@@ -59,6 +59,8 @@ developing my expertise in artificial intelligence and robotics.
 
 ## Featured Courses and Projects
 
+[View Complete Academic Course and Project Directory](CourseProjects.md)
+
 ### Computer Vision (ITAI 1378)
 
 Exploration of computer vision techniques, image processing,
